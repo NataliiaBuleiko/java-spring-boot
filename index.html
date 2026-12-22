@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#000000">
+  <meta name="description" content="Make your Beaconstone Vantage card your own. Explore eight considered palettes in Card Studio.">
+  <title>Card Studio · Beaconstone Financial</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10'/%3E%3Cpath d='m20 7 13 13-13 13L7 20Z' fill='%2394e7d6'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/src/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to Card Studio</a>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="bookmark" viewBox="0 0 24 24"><path d="M6 21V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v17l-6-4Z"/></symbol>
+    <symbol id="help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 4 2c-1 .6-1.5 1-1.5 3m0 3h.01"/></symbol>
+    <symbol id="spark" viewBox="0 0 24 24"><path d="M12 2c1 6 4 9 10 10-6 1-9 4-10 10C11 16 8 13 2 12c6-1 9-4 10-10Z"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></symbol>
+    <symbol id="chevron" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+    <symbol id="check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="lock" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3m-4 4v3"/></symbol>
+    <symbol id="rotate" viewBox="0 0 24 24"><path d="M4 10a8 8 0 1 1 1 8M4 4v6h6"/></symbol>
+    <symbol id="info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6m0-10h.01"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+    <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 17v4h16v-4"/></symbol>
+  </svg>
+  <header>
+    <div class="brand" aria-label="Beaconstone Financial"><span class="brand-mark" aria-hidden="true"></span><b>Beaconstone</b><span>financial</span></div>
+    <div class="header-actions">
+      <button class="text-button" id="saved-open" aria-label="Saved designs"><svg class="icon"><use href="#bookmark"/></svg><span>Saved designs</span><i id="saved-dot" hidden></i></button>
+      <button class="text-button" data-dialog="help-dialog" aria-label="Help with Card Studio"><svg class="icon"><use href="#help"/></svg><span>Need a hand?</span></button>
+      <div class="profile"><span class="avatar">FA</span><span class="profile-name">Florence A.</span></div>
+    </div>
+  </header>
+  <main id="main">
+    <nav class="breadcrumb" aria-label="Breadcrumb"><button class="text-button" data-dialog="cards-dialog">Your cards</button><svg class="icon"><use href="#chevron"/></svg><span>Beaconstone Vantage</span><svg class="icon"><use href="#chevron"/></svg><span aria-current="page">Card Studio</span></nav>
+    <div class="page-heading">
+      <div><div class="eyebrow pill">The Vantage Series · Card Studio</div><h1 id="page-title" tabindex="-1">Your card. <span>Your signature.</span></h1><p class="subtitle">A little expression. An everyday essential. A card that’s entirely you.</p></div>
+      <div class="tier-badge"><svg class="icon"><use href="#spark"/></svg>Vantage Altitude</div>
+    </div>
+    <ol class="steps" aria-label="Design progress"><li class="active" aria-current="step"><span>01</span>Your design</li><li class="step-line" aria-hidden="true"></li><li><span>02</span>Review</li><li class="step-line" aria-hidden="true"></li><li><span>03</span>Confirmation</li></ol>
+    <div class="studio">
+      <section class="preview" aria-label="Your card preview">
+        <div class="preview-top"><span>BEACONSTONE VANTAGE</span><span class="preview-status" id="preview-status">Live preview</span></div>
+        <div class="card-stage"><div class="orbit"></div><div class="orbit"></div><div class="orbit"></div><div class="card-shell" id="card-preview" role="img" aria-label="Navy Beaconstone Vantage card"></div></div>
+        <div class="preview-tools"><div class="segmented" role="group" aria-label="Card view"><button id="view-front" aria-pressed="true">Front</button><button id="view-back" aria-pressed="false">Back</button></div><span class="rotate-hint"><svg class="icon"><use href="#rotate"/></svg>A closer look, from both sides</span></div>
+        <div class="preview-foot"><div><strong id="design-title">Navy / The contour collection</strong><p>Inspired by the places you’ll go.</p></div><span class="metal-label"><svg class="icon"><use href="#spark"/></svg>A personal touch</span></div>
+      </section>
+      <section class="editor" id="design-panel" aria-label="Customize your card">
+        <div class="section-heading"><h2 id="palette-label">Find your shade.</h2><span>01 / 02</span></div>
+        <p class="description">Eight considered palettes. One that feels like you.</p>
+        <div class="palettes" id="palettes" role="group" aria-labelledby="palette-label"></div>
+        <div class="initials-section">
+          <div class="section-heading"><h2><label for="initials">Make your mark.</label></h2><span>02 / 02</span></div>
+          <p class="description">Your initials, with a place of their own.</p>
+          <div class="input-wrap"><input id="initials" value="FA" maxlength="3" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-describedby="initials-hint" aria-invalid="false"><span id="counter">2 / 3</span></div>
+          <p class="helper" id="initials-hint">Up to 3 letters (A–Z). Leave blank for a clean finish.</p>
+        </div>
+        <div class="detail-note"><svg class="icon"><use href="#info"/></svg><p>Screen colours may vary from your physical card.</p></div>
+      </section>
+      <section class="editor review-pane" id="review-panel" aria-label="Review your design" hidden>
+        <div class="eyebrow">One last look</div><h2>Every detail. All you.</h2><p class="description">Take a moment to check your design.<br>This is the card face you’re approving.</p>
+        <dl class="specs"><div><dt>Your card</dt><dd>Beaconstone Vantage</dd></div><div><dt>Tier</dt><dd>Vantage Altitude</dd></div><div><dt>Palette</dt><dd id="review-palette"></dd></div><div><dt>Initials</dt><dd id="review-initials"></dd></div></dl>
+        <label class="approval"><input type="checkbox" id="approval"><span>I’ve checked my palette and initials, and approve this card design.</span></label><p class="helper review-note">This preview simulates the design submission. No card will be ordered.</p>
+      </section>
+      <section class="editor review-pane" id="success-panel" aria-label="Design confirmation" hidden>
+        <div class="success-icon"><svg class="icon"><use href="#check"/></svg></div><h2>Your design is ready.</h2><p class="description">A little more you, wherever you go.<br>Your design has been confirmed in this preview.</p><div class="reference"><span>YOUR DEMO REFERENCE</span><strong id="reference"></strong></div><p class="description">A design worth keeping. Download your card artwork, or head back to explore another palette.</p><p class="helper">Demo complete. No order or payment has been placed.</p>
+      </section>
+    </div>
+    <div class="action-bar"><div class="save-status" role="status"><svg class="icon"><use href="#lock"/></svg><span id="save-status">Your card. Your personal touch.</span></div>
+      <div class="action-buttons" id="design-actions"><button class="button" id="save-draft"><svg class="icon"><use href="#bookmark"/></svg>Save draft</button><button class="button primary" id="review-button">Review your design<svg class="icon"><use href="#arrow"/></svg></button></div>
+      <div class="action-buttons" id="review-actions" hidden><button class="button" id="edit-design">Back to design</button><button class="button primary" id="confirm-design" disabled>Confirm design<svg class="icon"><use href="#arrow"/></svg></button></div>
+      <div class="action-buttons" id="success-actions" hidden><button class="button" id="new-design">Explore another design</button><button class="button primary" id="download-design"><svg class="icon"><use href="#download"/></svg>Download artwork</button></div>
+    </div>
+    <div class="bottom-strip">
+      <div class="reassurance"><svg class="icon"><use href="#spark"/></svg><div><strong>Considered, down to the detail.</strong><p>Curated palettes. A signature that’s yours.</p></div></div>
+      <div class="reassurance"><svg class="icon"><use href="#bookmark"/></svg><div><strong>Make a little room to decide.</strong><p>Save your design. Come back when you’re ready.</p></div></div>
+      <div class="reassurance"><svg class="icon"><use href="#help"/></svg><div><strong>A human touch, when you need it.</strong><p><button class="text-button guide-link" data-dialog="help-dialog">Explore the Card Studio guide</button></p></div></div>
+    </div>
+  </main>
+  <footer><span>© 2026 Beaconstone Financial Group</span><div class="footer-links"><span class="preview-tag">Project Keystone · Product preview</span><button class="text-button" data-dialog="about-dialog">About this preview</button><button class="text-button" data-dialog="reset-dialog">Reset demo</button></div></footer>
+  <dialog id="help-dialog" aria-labelledby="help-title"><div class="dialog-header"><h2 id="help-title">A little guidance.</h2><button class="close-button" data-close aria-label="Close guide">×</button></div><p>Make your Beaconstone Vantage card your own in a few simple steps.</p><details open><summary>How do I personalise my card?</summary><p>Choose Navy, Slate, Jade, Plum, Ice, Rose, Copper or Ocean, then add up to three letters. Your preview updates as you go.</p></details><details><summary>Can I save my design?</summary><p>Select Save draft to keep your design on this device for 30 days.</p></details><details><summary>Will this order a card?</summary><p>No. Card Studio is a product preview. No card order or payment will be placed.</p></details></dialog>
+  <dialog id="saved-dialog" aria-labelledby="saved-title"><div class="dialog-header"><h2 id="saved-title">A good place to return.</h2><button class="close-button" data-close aria-label="Close saved designs">×</button></div><div id="saved-content"></div></dialog>
+  <dialog id="cards-dialog" aria-labelledby="cards-title"><div class="dialog-header"><h2 id="cards-title">Your next everyday.</h2><button class="close-button" data-close aria-label="Close your cards">×</button></div><div class="eyebrow">Beaconstone Vantage</div><p>Meet your personal canvas. With Card Studio, choose a considered palette, add your initials and make your card feel like you.</p><button class="button primary" data-close>Make it yours</button></dialog>
+  <dialog id="about-dialog" aria-labelledby="about-title"><div class="dialog-header"><h2 id="about-title">From idea to everyday.</h2><button class="close-button" data-close aria-label="Close preview information">×</button></div><div class="eyebrow">Project Keystone</div><p>This interactive preview brings the Card Studio design journey to life: eight considered palettes, personal initials, saved designs and artwork approval.</p><p>No order or payment will be placed. Your saved design stays in this browser.</p></dialog>
+  <dialog id="reset-dialog" aria-labelledby="reset-title"><div class="dialog-header"><h2 id="reset-title">A fresh canvas?</h2><button class="close-button" data-close aria-label="Cancel reset">×</button></div><p>This clears the saved draft and starts the demo again with Navy and the initials FA.</p><div class="dialog-actions"><button class="button" data-close>Keep designing</button><button class="button primary" id="reset-demo">Start fresh</button></div></dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
